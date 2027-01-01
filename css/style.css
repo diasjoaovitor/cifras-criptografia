@@ -1,0 +1,156 @@
+:root {
+  --background: #d9dde0;
+  --primary: #3d4a54;
+  --primary-hover: #56656f;
+  --on-primary: #fff;
+}
+
+.cerca-de-ferrovia {
+  --background: #f7d7ca;
+  --primary: #407391;
+  --primary-hover: #335c74;
+}
+
+.cifra-de-cesar {
+  --background: #ccbb6e;
+  --primary: #5f5630;
+  --primary-hover: #474024;
+  --on-primary: #fff8d6;
+}
+
+.cifra-vigenere {
+  --background: #a0a0a0;
+  --primary: #505050;
+  --primary-hover: #383838;
+  --on-primary: #f0f0f0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: var(--background);
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+header,
+footer {
+  padding: 1rem;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  text-align: center;
+}
+
+header a {
+  color: inherit;
+  font-size: 1rem;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 6vw, 2.25rem);
+}
+
+footer {
+  font-size: 1rem;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 540px;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+
+form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.375rem;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 0.625rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #fff;
+  color: inherit;
+  font: inherit;
+}
+
+textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+button {
+  flex: 1 1 9rem;
+  padding: 0.625rem;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: var(--primary-hover);
+}
+
+:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 2px;
+}
+
+header :focus-visible {
+  outline-color: currentColor;
+}
+
+.ciphers {
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+}
+
+.ciphers a {
+  display: block;
+  padding: 1rem;
+  border-radius: 10px;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.ciphers a:hover {
+  background-color: var(--primary-hover);
+}
